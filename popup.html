@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rentr Price Insight</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>Rentr Price Insight</h2>
+    <p class="subtitle">Smart rental price evaluation</p>
+
+    <div class="form-group">
+      <label>City</label>
+      <input id="city" placeholder="e.g. London" />
+    </div>
+
+    <div class="form-group">
+      <label>Area (sqft)</label>
+      <input id="area" type="number" placeholder="e.g. 750" />
+    </div>
+
+    <div class="form-group">
+      <label>Current Rent (£)</label>
+      <input id="rent" type="number" placeholder="e.g. 2200" />
+    </div>
+
+    <button id="analyzeBtn">Analyze Price</button>
+
+    <div id="result" class="result hidden">
+      <div class="price">
+        £<span id="fairRent"></span>
+      </div>
+      <div id="verdict" class="badge"></div>
+      <p class="explanation">
+        Estimated fair rent based on city demand and property size.
+      </p>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
